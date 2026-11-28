@@ -13,4 +13,4 @@ testy-mcp-server init https://testy.example.org
 testy-mcp-server login
 ```
 
-Use the path printed by `command -v testy-mcp-server` as the command in your MCP client. See the [server documentation](https://github.com/v0hmly/testy-mcp/blob/v0.1.0-rc1/README.md) for the configuration format.
+Use the path printed by `command -v testy-mcp-server` as the command in your MCP client. See the [server documentation](https://github.com/v0hmly/testy-mcp/blob/v0.1.0-RC2/README.md) for the configuration format.
