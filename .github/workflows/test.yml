@@ -1,0 +1,32 @@
+name: Homebrew install
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Use the proposed tap for pull requests
+        if: github.event_name == 'pull_request'
+        run: brew tap v0hmly/tap "$GITHUB_WORKSPACE"
+      - name: Install and test on the runner's native architecture
+        run: |
+          brew install v0hmly/tap/testy-mcp-server
+          test "$(lipo -archs "$(command -v testy-mcp-server)")" = "$(uname -m)"
+          brew test v0hmly/tap/testy-mcp-server
