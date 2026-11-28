@@ -1,16 +1,16 @@
 class TestyMcpServer < Formula
   desc "Local MCP server for TestY test management"
   homepage "https://github.com/v0hmly/testy-mcp"
-  version "0.1.0-rc1"
+  version "0.1.0-RC2"
 
   on_macos do
     on_arm do
-      url "https://github.com/v0hmly/testy-mcp/releases/download/v0.1.0-rc1/testy-mcp-server_0.1.0-rc1_darwin_arm64.tar.gz"
-      sha256 "3baf3c8df2bd13c9aace0754bf6155ce8c249eb4b61bf4e215b6ea084fd55be9"
+      url "https://github.com/v0hmly/testy-mcp/releases/download/v0.1.0-RC2/testy-mcp-server_0.1.0-RC2_darwin_arm64.tar.gz"
+      sha256 "0f848dd552880e770d62b11aab622306488e5baf81331f5fad4f9a988c66455c"
     end
     on_intel do
-      url "https://github.com/v0hmly/testy-mcp/releases/download/v0.1.0-rc1/testy-mcp-server_0.1.0-rc1_darwin_amd64.tar.gz"
-      sha256 "f419a23b26eb3be47ccbfd94b0e2f7c3429adddd962189092380479736e437e7"
+      url "https://github.com/v0hmly/testy-mcp/releases/download/v0.1.0-RC2/testy-mcp-server_0.1.0-RC2_darwin_amd64.tar.gz"
+      sha256 "f249c78943740d9af5d28d0c7489da84d590845637dbb6b0244037a88dd37b64"
     end
   end
 
